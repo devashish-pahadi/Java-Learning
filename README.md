@@ -13,6 +13,7 @@ Object-Oriented Programming, Data Structures and Algorithms.
 - Conditionals and Loops
 - Methods and Functions
 - Arrays and ArrayLists
+- Linear Search Algorithm
 
 ## Learning Resources
 
