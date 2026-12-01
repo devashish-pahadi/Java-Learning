@@ -5,7 +5,7 @@ import java.util.Arrays;
 public class Leeccode34 {
     static void main(String[] args) {
      int[] nums = {1, 3, 3, 3, 4, 4, 6};
-     int target = 3;
+     int target = 2;
      int[] ans = searchRange(nums, target);
         System.out.println(Arrays.toString(ans));
     }
@@ -22,11 +22,14 @@ public class Leeccode34 {
         int ans = -1;
         while(start <= end) {
             int mid = start + (end - start)/2;
-            if(target <  nums[mid]) {
+            if(target == nums[mid]) {
+                ans = mid;
+            }
+            if(target <=  nums[mid]) {
                 end = mid - 1;
-            }else if(target > nums[mid]) {
+            }else{
                 start = mid + 1;
-            }else ans = mid;
+            }
 
         }
         return ans;
@@ -37,11 +40,14 @@ public class Leeccode34 {
         int ans = -1;
         while(start <= end) {
             int mid = start + (end - start)/2;
-            if(target > nums[mid]) {
+            if(target == nums[mid]) {
+                ans = mid;
+            }
+            if(target >= nums[mid]) {
                 start = mid + 1;
-            }else if(target < nums[mid]) {
+            }else{
                 end = mid - 1;
-            } else ans = mid;
+            }
 
         }
         return ans;
