@@ -16,8 +16,9 @@ public class InfiniteArray {
 
         while(answer == -1){
             answer = binarySearch(arr, target, start, end);
-            start = end + 1;
-            end = end*2;
+            int newStart = end + 1;
+            end += (end - start + 1) * 2;
+            start = newStart;
         }
         return answer;
     }
