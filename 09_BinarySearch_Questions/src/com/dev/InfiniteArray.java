@@ -32,8 +32,6 @@ public class InfiniteArray {
                 start = mid +1;
             }else return mid;
         }
-
-
         return -1;
     }
 }
