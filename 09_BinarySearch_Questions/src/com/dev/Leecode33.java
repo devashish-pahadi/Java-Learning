@@ -12,7 +12,6 @@ public class Leecode33 {
         if(pivot == -1) {
             return orderAgnosticBS(arr, target, 0, arr.length-1);
         }
-
         int answer = orderAgnosticBS(arr, target, 0, pivot);
         if(answer!=-1){
             return answer;
