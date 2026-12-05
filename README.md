@@ -14,6 +14,7 @@ Object-Oriented Programming, Data Structures and Algorithms.
 - Methods and Functions
 - Arrays and ArrayLists
 - Linear Search Algorithm
+- Binary Search Algorithms
 
 ## Learning Resources
 
