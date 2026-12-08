@@ -4,9 +4,9 @@ public class Leetcode1095 {
     static void main(String[] args) {
         int[] arr = {1,2,3,4,5,3,1};
         int target = 3;
-
     }
 //solution can't be used directly, once we know OOPs we can solve it completely since we require implementation
+
     static int search(int[] arr, int target ){
         int peak = peakInArray(arr);
         int ans = orderAgnosticBS(arr, target, 0, peak);
@@ -18,6 +18,7 @@ public class Leetcode1095 {
 
 
     }
+    
     static int orderAgnosticBS(int[] arr, int target, int start, int end) {
         boolean isAsc = arr[0] <= arr[arr.length -1 ];
 
