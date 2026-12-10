@@ -3,21 +3,27 @@ import java.util.Arrays;
 public class BubbleSort {
     public static void main(String[] args) {
         int[] arr = {12, 46, 13, 42, 56, 12, 34};
-        int[] Sorted = sorted(arr);
-        System.out.println(Arrays.toString(Sorted));
+        sorted(arr);
+        System.out.println(Arrays.toString(arr));
     }
 
 
-    static int[] sorted(int[] arr) {
-
-        for (int i = arr.length-1; i >= 1; i--)
-            for (int j = 0; j < i; j++) {
-                if(arr[j] > arr[j+1]) {
+    static void sorted(int[] arr) {
+        boolean swapped;
+        for (int i = 0; i < arr.length; i++) {
+            swapped = false;
+            for (int j = 1; j < arr.length - i - 1; j++) {
+                if (arr[j] > arr[j + 1]) {
                     int temp = arr[j];
                     arr[j] = arr[j + 1];
-                    arr[j+1] = temp;
+                    arr[j + 1] = temp;
+                    swapped = true;
                 }
             }
-        return arr;
+            if(!swapped) {
+                break;
+            }
+        }
+
     }
 }
